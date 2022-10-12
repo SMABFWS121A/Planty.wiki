@@ -23,6 +23,6 @@
 | AAA | ~ 1100 mAh | 55h | 110000h |
 | CR2450 | 560 mAh | 28h | 56000h (6 Years)|
 
-However, only the deep sleep is taken into consideration here. It must still be measured how much energy is consumed to send/receive 4 requests per day.
+However, only the deep sleep is taken into consideration here. It must still be measured how much energy is consumed to send/receive 4 requests per day. Likewise, the energy consumption of the humidity sensor has not yet been included here.
 
 ***
