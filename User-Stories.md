@@ -1,11 +1,11 @@
-* Ich als Pflanzenbesitzer möchte daran erinnert werden, wann ich meine Pflanzen gießen muss, damit diese nicht austrocknen und ich emotional entlastet bin.
+*I, as a plant owner, want to be reminded when to water my plants so they don't dry out and I am emotionally relieved.
 
-* Ich als Pflanzenbesitzer möchte die Möglichkeit haben, über eine Website Informationen abzurufen, um gesünderes und besserer Wachstum zu erzielen.
+*I, as a plant owner, want to be able to access information through a website for healthier and better growth.
 
-* Ich als Pflanzenbesitzer möchte meine Pflanzen über eine Website managen können, damit ich weniger Zeit in die optimale Pflege der pflanzen stecken muss. 
-(Pflanzen haben keinen linearen Zyklus, sondern werden von äußeren Faktoren beeinflusst.)
+*I, as a plant owner, want to be able to manage my plants through a website so I can spend less time on optimal plant care. (Plants do not have a linear cycle, they are affected by external factors).
 
-* Ich als Pflanzenbesitzer, möchte eine Langlebigkeit des Sensors , damit die Batterie nicht ständig ausgewechselt werden muss, somit erziele ich eine Kostenersparnis.
+*I, as a plant owner, would like the sensor to have a long life, so that the battery does not have to be constantly replaced, thus I achieve a cost saving.
+
 
 
 
