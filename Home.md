@@ -1,1 +1,1 @@
-Welcome to the Planty wiki!
+The project will be programmed with Java Quarkus.
