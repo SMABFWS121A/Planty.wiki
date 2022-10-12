@@ -1,4 +1,6 @@
-The following page deals with the energy balance of the individual components.
+# The following page deals with the energy balance of the individual components.
+
+***
 
 ### The ESP32 has different modes to manage its power consumption. These modes are listed here:
 
@@ -18,7 +20,9 @@ The following page deals with the energy balance of the individual components.
 | Power Source  | Power | Time running (Modem Sleep) | Time running (Deep Sleep) |
 | ------------- | ------------- | ------------- | ------------- |
 | AA | ~ 3000 mAh | 150h | 300000h |
-| AAA | ~ 1100 mAh |  | 55h | 110000h |
+| AAA | ~ 1100 mAh | 55h | 110000h |
 | CR2450 | 560 mAh | 28h | 56000h (6 Years)|
 
 However, only the deep sleep is taken into consideration here. It must still be measured how much energy is consumed to send/receive 4 requests per day.
+
+***
