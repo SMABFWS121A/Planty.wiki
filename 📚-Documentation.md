@@ -1,4 +1,6 @@
-## Import HttpClientModule
+### Import HttpClientModule
+<details>
+<summary>Expand</summary>
 To make a HTTP Get request, we need to make use of the [HttpClientModule](https://angular.io/api/common/http/HttpClientModule), which is part of the package @angular/common/http. Open the app.module.ts and import it.
 
 You must also include it in the the imports array as shown below.
@@ -191,5 +193,16 @@ In the last step we're addind our app-management-table component to our manageme
   </app-management-table>
 
 </div>
-
 ```
+</details>
+
+***
+
+### Sensor Structure
+<details>
+  <summary>Expand</summary>
+
+  ```
+  long console output here
+  ```
+</details>
