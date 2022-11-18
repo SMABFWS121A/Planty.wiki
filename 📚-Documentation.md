@@ -203,6 +203,6 @@ In the last step we're addind our app-management-table component to our manageme
   <summary>Expand</summary>
 
   ```
-  long console output here
+  * long console output here
   ```
 </details>
